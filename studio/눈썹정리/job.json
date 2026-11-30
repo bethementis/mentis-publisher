@@ -14,8 +14,10 @@
     "handle": "@Elijah Forcier",
     "permission": "11-12"
   },
-  "trim": {
-    "start": 0,
-    "end": 42.2
+  "trimmed": {
+    "start": 0.0,
+    "end": 42.2,
+    "from": 49.07,
+    "at": "2026-11-30T15:34:15+09:00"
   }
 }

@@ -1,8 +1,8 @@
 {
-  "duration": 49.07,
+  "duration": 42.2,
   "segments": [
     {
-      "start": 0,
+      "start": 0.0,
       "end": 0.74,
       "text": "남자들이 유전적으로 눈썹이 더",
       "src": "Do you know guys genetically have better"
@@ -240,36 +240,6 @@
       "end": 41.26,
       "text": "끝부분을 다듬어 주세요.",
       "src": "details, especially around the ends."
-    },
-    {
-      "start": 44.36,
-      "end": 44.88,
-      "text": "출시할 예정입니다",
-      "src": "And I'm launching the eyebrow collection"
-    },
-    {
-      "start": 44.88,
-      "end": 46.1,
-      "text": "10월 1일입니다.",
-      "src": "October 1st."
-    },
-    {
-      "start": 46.1,
-      "end": 47.5,
-      "text": "이 콘텐츠에 접근하고 싶으시다면,",
-      "src": "So if you want access to this comment,"
-    },
-    {
-      "start": 47.5,
-      "end": 48.22,
-      "text": "'Refine'을 검색하시거나 제",
-      "src": "Refine, or hit the link in my bio."
-    },
-    {
-      "start": 48.22,
-      "end": 48.9,
-      "text": "프로필의 링크를 클릭해 주세요.",
-      "src": "Refine, or hit the link in my bio."
     }
   ],
   "steps": [],
