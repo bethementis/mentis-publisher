@@ -1,0 +1,27 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "17942972259401223",
+    "permalink": "https://www.instagram.com/reel/DgXRtjfIkpf/"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "76f5HMXx7Nk",
+    "url": "https://youtube.com/shorts/76f5HMXx7Nk",
+    "privacy": "public",
+    "music": null
+  },
+  "tiktok": {
+    "ok": false,
+    "error": "HTTP 400: {'code': 'invalid_params', 'message': 'The chunk size is invalid', 'log_id': '202611301917115E141E3CA823E00A37B6'}"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-11-30_눈썹정리",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": []
+  },
+  "updated_at": "2026-11-30T20:17:11+09:00"
+}
