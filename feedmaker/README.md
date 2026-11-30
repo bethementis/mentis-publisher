@@ -87,3 +87,7 @@ main에 올라가면 GitHub Actions의 **"피드 메이커 팀 스타일 반영"
 ## 알아둘 점
 - 저장소가 공개라서 결과 이미지(카드 PNG, ZIP), 사진, 개인 자료는 올리지 않습니다. `feedmaker/.gitignore` 가 막아 둡니다.
 - 사진 라이브러리·피드 보관함 데이터는 claude.ai 계정 쪽에 저장되고, 이 저장소에는 올라가지 않습니다.
+
+## 피드 리메이크 (remake.html)
+다른 곳에서 만든 카드 이미지를 넣으면 Claude가 글자를 읽어 맨티스 규격(팀 기본 스타일)으로 다시 짜고, 사진만 새로 넣어 받는 도구예요.
+`remake.html` 은 손으로 고치지 말고, `index.html` 을 고친 뒤 `python3 feedmaker/build_remake.py` 로 다시 만들어요. 카드 규격이 피드 메이커와 항상 같아져요.
