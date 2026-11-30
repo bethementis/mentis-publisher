@@ -2,7 +2,7 @@
   "duration": 49.07,
   "segments": [
     {
-      "start": 0.0,
+      "start": 0,
       "end": 0.74,
       "text": "남자들이 유전적으로 눈썹이 더",
       "src": "Do you know guys genetically have better"
@@ -242,24 +242,6 @@
       "src": "details, especially around the ends."
     },
     {
-      "start": 41.26,
-      "end": 42.68,
-      "text": "이 모든 도구들은 사실 제",
-      "src": "All these tools are actually from my"
-    },
-    {
-      "start": 42.68,
-      "end": 43.56,
-      "text": "브랜드 ‘Refine’입니다.",
-      "src": "brand, Refine."
-    },
-    {
-      "start": 43.56,
-      "end": 44.36,
-      "text": "그리고 제가 눈썹 컬렉션을",
-      "src": "And I'm launching the eyebrow collection"
-    },
-    {
       "start": 44.36,
       "end": 44.88,
       "text": "출시할 예정입니다",
@@ -293,6 +275,10 @@
   "steps": [],
   "hook": "",
   "credit": "영상: @Elijah Forcier",
-  "credit_on": true,
-  "styles": {}
+  "credit_on": false,
+  "styles": {
+    "logo": {
+      "opacity": 0.65
+    }
+  }
 }

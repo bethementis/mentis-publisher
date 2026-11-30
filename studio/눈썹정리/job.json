@@ -13,5 +13,9 @@
   "credit": {
     "handle": "@Elijah Forcier",
     "permission": "11-12"
+  },
+  "trim": {
+    "start": 0,
+    "end": 42.2
   }
 }
