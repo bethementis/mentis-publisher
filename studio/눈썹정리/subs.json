@@ -2,7 +2,7 @@
   "duration": 42.2,
   "segments": [
     {
-      "start": 0.0,
+      "start": 0,
       "end": 0.74,
       "text": "남자들이 유전적으로 눈썹이 더",
       "src": "Do you know guys genetically have better"
@@ -27,8 +27,14 @@
     },
     {
       "start": 3.88,
+      "end": 4.7,
+      "text": "먼저 마이크로블레이드부터",
+      "src": "Starting with the microblades."
+    },
+    {
+      "start": 4.7,
       "end": 5.26,
-      "text": "먼저 마이크로블레이드부터 시작해 볼게요.",
+      "text": "시작해 볼게요.",
       "src": "Starting with the microblades."
     },
     {
