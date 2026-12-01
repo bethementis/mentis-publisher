@@ -64,12 +64,24 @@ def tt_me():
     return {"username": d.get("data", {}).get("user", {}).get("display_name")}
 
 
+WHOLE_MAX = 64 * 1000 * 1000   # 이 크기까지는 한 번에 통째로 보낸다
+
+
+def chunk_plan(size):
+    """틱톡 규칙(미디어 전송 가이드): 조각은 5~64MB, 마지막 조각은 남는 바이트를 붙여 128MB까지,
+    조각 수 = floor(전체 / 조각 크기). 64MB 이하는 통째로(chunk_size = 전체 크기) 보낸다.
+    예전엔 10MB 기준으로 나눠서 10~20MB 영상이 '조각 1개인데 조각 크기 ≠ 전체'가 되어
+    'The chunk size is invalid' 로 실패했다 (11/12~12/1 릴스)."""
+    if size <= WHOLE_MAX:
+        return size, 1
+    return CHUNK, size // CHUNK
+
+
 def tt_upload_draft(video_path):
     """영상을 틱톡 인박스(임시저장)로 보낸다. 사용자가 앱 알림에서 마무리해서 게시."""
     tok = access_token()
     size = Path(video_path).stat().st_size
-    chunk = size if size <= CHUNK else CHUNK
-    count = max(1, size // chunk)
+    chunk, count = chunk_plan(size)
     init = _check(requests.post(f"{API}/post/publish/inbox/video/init/", json={
         "source_info": {"source": "FILE_UPLOAD", "video_size": size,
                         "chunk_size": chunk, "total_chunk_count": count}},
