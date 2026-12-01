@@ -1,0 +1,33 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "18120439592002358",
+    "permalink": "https://www.instagram.com/p/DgaB37bjuhy/"
+  },
+  "threads": {
+    "ok": true,
+    "thread_id": "18098625755660431",
+    "permalink": "https://www.threads.com/@bethementis/post/DgaB5cvIWSE"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "ccye3AF04u4",
+    "url": "https://youtube.com/shorts/ccye3AF04u4",
+    "privacy": "public",
+    "music": "on-my-level.mp3"
+  },
+  "tiktok": {
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7714318846600939540",
+    "mode": "inbox"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-12-01_매력-포인트-5가지",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": []
+  },
+  "updated_at": "2026-12-01T21:58:07+09:00"
+}
