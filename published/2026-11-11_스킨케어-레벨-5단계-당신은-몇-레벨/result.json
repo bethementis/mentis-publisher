@@ -12,8 +12,9 @@
     "music": null
   },
   "tiktok": {
-    "ok": false,
-    "error": "HTTP 400: {'code': 'invalid_params', 'message': 'The chunk size is invalid', 'log_id': '20261201204847138D7F0613F43E74029F'}"
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7714588762710296597",
+    "mode": "inbox"
   },
   "outbox": {
     "ok": true,
@@ -23,5 +24,5 @@
     ],
     "skipped": []
   },
-  "updated_at": "2026-12-01T21:48:48+09:00"
+  "updated_at": "2026-12-02T15:27:36+09:00"
 }
