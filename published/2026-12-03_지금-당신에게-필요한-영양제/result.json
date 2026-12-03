@@ -1,0 +1,33 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "18199123285397003",
+    "permalink": "https://www.instagram.com/p/DgfJqIcjZfL/"
+  },
+  "threads": {
+    "ok": true,
+    "thread_id": "17997788151025726",
+    "permalink": "https://www.threads.com/@bethementis/post/DgfJrpGoHaJ"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "O5tzSnOJYxs",
+    "url": "https://youtube.com/shorts/O5tzSnOJYxs",
+    "privacy": "public",
+    "music": "vlog.mp3"
+  },
+  "tiktok": {
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7715056846696024070",
+    "mode": "inbox"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-12-03_지금-당신에게-필요한-영양제",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": []
+  },
+  "updated_at": "2026-12-03T21:41:56+09:00"
+}

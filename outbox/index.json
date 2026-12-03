@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "folder": "2026-12-03_지금-당신에게-필요한-영양제",
+      "platforms": [
+        "naver"
+      ],
+      "base_url": "https://raw.githubusercontent.com/bethementis/mentis-publisher/main/outbox/2026-12-03_지금-당신에게-필요한-영양제/"
+    },
+    {
       "date": "2026-12-01",
       "folder": "2026-12-01_매력-포인트-5가지",
       "platforms": [
