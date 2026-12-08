@@ -1,0 +1,35 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "18107259815437976",
+    "permalink": "https://www.instagram.com/p/Dgqq2CWjOuo/"
+  },
+  "threads": {
+    "ok": true,
+    "thread_id": "18159766696525811",
+    "permalink": "https://www.threads.com/@bethementis/post/Dgqq3qtI9uq"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "HMOQx-nWjrE",
+    "url": "https://youtube.com/shorts/HMOQx-nWjrE",
+    "privacy": "public",
+    "music": "vlog.mp3"
+  },
+  "tiktok": {
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7716717151986452500",
+    "mode": "inbox"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-12-08_나이트루틴",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": [
+      "샤오홍슈: zh/ 중국어 카드나 post.json 의 xhs 제목·본문이 없어서 건너뜀"
+    ]
+  },
+  "updated_at": "2026-12-08T09:04:07+09:00"
+}

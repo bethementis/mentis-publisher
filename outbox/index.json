@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
+      "folder": "2026-12-08_나이트루틴",
+      "platforms": [
+        "naver"
+      ],
+      "base_url": "https://raw.githubusercontent.com/bethementis/mentis-publisher/main/outbox/2026-12-08_나이트루틴/"
+    },
+    {
       "date": "2026-12-03",
       "folder": "2026-12-03_지금-당신에게-필요한-영양제",
       "platforms": [
