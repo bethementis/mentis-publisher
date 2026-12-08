@@ -1,0 +1,35 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "17885599308631288",
+    "permalink": "https://www.instagram.com/p/DgtBnd9F9SZ/"
+  },
+  "threads": {
+    "ok": true,
+    "thread_id": "18117368291142489",
+    "permalink": "https://www.threads.com/@bethementis/post/DgtBo4ACb83"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "nloxTxhzpLY",
+    "url": "https://youtube.com/shorts/nloxTxhzpLY",
+    "privacy": "public",
+    "music": "how-to-love-you.mp3"
+  },
+  "tiktok": {
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7717056653002213383",
+    "mode": "inbox"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-12-09_피부관리루틴(ㅅㅎ)",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": [
+      "샤오홍슈: zh/ 중국어 카드나 post.json 의 xhs 제목·본문이 없어서 건너뜀"
+    ]
+  },
+  "updated_at": "2026-12-09T07:01:32+09:00"
+}
