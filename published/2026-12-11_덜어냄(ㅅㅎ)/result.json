@@ -1,0 +1,35 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "18339833839263632",
+    "permalink": "https://www.instagram.com/p/Dgyu6bdlCbw/"
+  },
+  "threads": {
+    "ok": true,
+    "thread_id": "17963431338322910",
+    "permalink": "https://www.threads.com/@bethementis/post/Dgyu8CXDiUb"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "GDuubT1rw5o",
+    "url": "https://youtube.com/shorts/GDuubT1rw5o",
+    "privacy": "public",
+    "music": "never-gonna-leave-my-mind.mp3"
+  },
+  "tiktok": {
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7717878993432823816",
+    "mode": "inbox"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-12-11_덜어냄(ㅅㅎ)",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": [
+      "샤오홍슈: zh/ 중국어 카드나 post.json 의 xhs 제목·본문이 없어서 건너뜀"
+    ]
+  },
+  "updated_at": "2026-12-11T12:13:48+09:00"
+}

@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "date": "2026-12-11",
+      "folder": "2026-12-11_덜어냄(ㅅㅎ)",
+      "platforms": [
+        "naver"
+      ],
+      "base_url": "https://raw.githubusercontent.com/bethementis/mentis-publisher/main/outbox/2026-12-11_덜어냄(ㅅㅎ)/"
+    },
+    {
       "date": "2026-12-09",
       "folder": "2026-12-09_피부관리루틴(ㅅㅎ)",
       "platforms": [
@@ -39,14 +47,6 @@
         "naver"
       ],
       "base_url": "https://raw.githubusercontent.com/bethementis/mentis-publisher/main/outbox/2026-11-30_눈썹정리/"
-    },
-    {
-      "date": "2026-11-26",
-      "folder": "2026-11-26_이성이-캐치하는-5가지",
-      "platforms": [
-        "naver"
-      ],
-      "base_url": "https://raw.githubusercontent.com/bethementis/mentis-publisher/main/outbox/2026-11-26_이성이-캐치하는-5가지/"
     }
   ]
 }
