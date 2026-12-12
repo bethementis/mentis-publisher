@@ -1,0 +1,652 @@
+{
+  "date": "2026-12-12",
+  "collected_at": "2026-12-12T19:51:44+09:00",
+  "errors": {
+    "tiktok": "HTTP 401: {'code': 'scope_not_authorized', 'message': 'The user did not authorize the scope required for completing this request.', 'log_id': '2026121218520140BC4DAA76FCB3697AC1'}"
+  },
+  "instagram": {
+    "token": "IG_INSIGHTS_TOKEN",
+    "account": {
+      "followers_count": 0,
+      "follows_count": 13,
+      "media_count": 15,
+      "yesterday": {
+        "reach": 2,
+        "views": 4,
+        "profile_views": 1,
+        "accounts_engaged": 0,
+        "total_interactions": 0
+      },
+      "online_followers": null
+    },
+    "posts": [
+      {
+        "id": "18339833839263632",
+        "timestamp": "2026-12-11T03:11:24+0000",
+        "permalink": "https://www.instagram.com/p/Dgyu6bdlCbw/",
+        "media_type": "CAROUSEL_ALBUM",
+        "like_count": 0,
+        "comments_count": 0,
+        "caption_head": "피부 좋은 남자들은 비싼 화장품을 쓰는 게 아니야. 남들이 안 하는 걸 할 뿐이지.  피부가 안 좋으면 다들 제일 먼저 화장품부터 바꿔. 더 비싼 크림, 더 유명한 세럼, 더 센 클렌저. 근데 이상하게 피부는 그대로거나, 오히려 더 뒤집혀.  이유는 단순해. 피부는 뭘 더 바르느냐보다 뭘 하지 않느냐에서 갈리거든.  괜히 얼굴 만지는 손, 하루에도 몇 번씩 박박 씻어내는 세안, 피부가 목마른데도 아침저녁 한 번씩만 바르는 크림.  이런 사소한 습관들이 쌓여서 지금 네 피부를 만든 거야.  반대로 말하면, 습관만 바꿔도 피부는 따라온다는 거지.  그리고 하나 더. 혼자서 안 되는 트러블은 버티는 게 아니라 병원에 가는 거야. 그것도 관리다.  오늘은 뻔한 거 말고, 진짜 피부 좋은 사람들이 조용히 하고 있는 루틴만 골랐어.  저장해두고 하나씩 따라 해봐. 한 달 뒤 거울 보면 알게 될 거야.  Mentis는 남들이 대충 넘기는 걸 제대로 알려주는 계정이야. 피부도, 몸도, 태도도.  다음 편도 놓치기 싫으면 팔로우해둬.  #남자피부관리 #남자스킨케어 #피부루틴 #맨즈뷰티 #Mentis",
+        "insights": {
+          "reach": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "total_interactions": 0
+        },
+        "mentis": {
+          "folder": "2026-12-11_덜어냄(ㅅㅎ)",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": null
+      },
+      {
+        "id": "17885599308631288",
+        "timestamp": "2026-12-08T21:59:23+0000",
+        "permalink": "https://www.instagram.com/p/DgtBnd9F9SZ/",
+        "media_type": "CAROUSEL_ALBUM",
+        "like_count": 0,
+        "comments_count": 0,
+        "caption_head": "피부 좋은 남자들은 비싼 화장품을 쓰는 게 아니야. 남들이 안 하는 걸 할 뿐이지.  피부가 안 좋으면 다들 제일 먼저 화장품부터 바꿔. 더 비싼 크림, 더 유명한 세럼, 더 센 클렌저. 근데 이상하게 피부는 그대로거나, 오히려 더 뒤집혀.  이유는 단순해. 피부는 뭘 더 바르느냐보다 뭘 하지 않느냐에서 갈리거든.  괜히 얼굴 만지는 손, 하루에도 몇 번씩 박박 씻어내는 세안, 피부가 목마른데도 아침저녁 한 번씩만 바르는 크림.  이런 사소한 습관들이 쌓여서 지금 네 피부를 만든 거야.  반대로 말하면, 습관만 바꿔도 피부는 따라온다는 거지.  그리고 하나 더. 혼자서 안 되는 트러블은 버티는 게 아니라 병원에 가는 거야. 그것도 관리다.  오늘은 뻔한 거 말고, 진짜 피부 좋은 사람들이 조용히 하고 있는 루틴만 골랐어.  저장해두고 하나씩 따라 해봐. 한 달 뒤 거울 보면 알게 될 거야.  Mentis는 남들이 대충 넘기는 걸 제대로 알려주는 계정이야. 피부도, 몸도, 태도도.  다음 편도 놓치기 싫으면 팔로우해둬.  #남자피부관리 #남자스킨케어 #피부루틴 #맨즈뷰티 #Mentis",
+        "insights": {
+          "reach": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "total_interactions": 0
+        },
+        "mentis": {
+          "folder": "2026-12-09_피부관리루틴(ㅅㅎ)",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": null
+      },
+      {
+        "id": "18107259815437976",
+        "timestamp": "2026-12-08T00:01:55+0000",
+        "permalink": "https://www.instagram.com/p/Dgqq2CWjOuo/",
+        "media_type": "CAROUSEL_ALBUM",
+        "like_count": 0,
+        "comments_count": 0,
+        "caption_head": "당신 샤워, 그냥 씻기만 하고 있진 않나? 순서와 습관만 바꿔도 샤워 시간의 퀄리티가 달라진다. 오늘 밤 샤워부터 하나씩 따라 해보자. 저장해두고 필요할 때 다시 보고, 팔로우하면 더 많은 관리 팁을 볼 수 있다.  #남자자기관리 #남자스킨케어 #그루밍 #나이트루틴 #샤워루틴 #바디케어 #멘티스 #Mentis",
+        "insights": {
+          "reach": 1,
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "total_interactions": 0
+        },
+        "mentis": {
+          "folder": "2026-12-08_나이트루틴",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "18199123285397003",
+        "timestamp": "2026-12-03T12:40:17+0000",
+        "permalink": "https://www.instagram.com/p/DgfJqIcjZfL/",
+        "media_type": "CAROUSEL_ALBUM",
+        "like_count": 0,
+        "comments_count": 0,
+        "caption_head": "영양제 10개 먹는다고 몸이 10배 좋아지진 않아.  다들 한 번쯤 그래봤잖아. 누가 좋다길래 사고, 광고 보고 사고, 어느새 책상 위엔 뚜껑도 안 딴 통들만 쌓여 있고.  근데 영양제는 원래 그런 게 아니야. 영양제는 없는 걸 채우는 거지, 있는 걸 더 좋게 만드는 마법이 아니거든.  이미 충분한 걸 더 먹으면 그냥 버려지고, 진짜 부족한 걸 채우면 그때부터 몸이 달라진다.  피부가 자꾸 뒤집히는 사람, 운동하는데 몸이 안 붙는 사람, 늘 피곤하고 무기력한 사람. 필요한 게 전부 다르다.  그래서 질문을 바꿔야 해. \"뭐가 좋아?\"가 아니라 \"나한테 지금 뭐가 부족해?\"로.  이 질문 하나로 쓸데없이 나가던 돈은 줄고, 효과는 올라간다.  오늘은 목적별로 딱 필요한 것만 정리했어. 피부, 입냄새, 근육, 남자, 그리고 네 여자친구까지.  이건 저장해두고 영양제 살 때마다 다시 꺼내봐.  Mentis는 남들이 대충 넘기는 걸 제대로 알려주는 계정이야. 몸도, 외모도, 태도도.  다음 편도 놓치기 싫으면 팔로우해둬.  #남자영양제 #영양제추천 #자기관리 #맨즈뷰티 #Mentis",
+        "insights": {
+          "reach": 2,
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "total_interactions": 0
+        },
+        "mentis": {
+          "folder": "2026-12-03_지금-당신에게-필요한-영양제",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "18120439592002358",
+        "timestamp": "2026-12-01T12:56:02+0000",
+        "permalink": "https://www.instagram.com/p/DgaB37bjuhy/",
+        "media_type": "CAROUSEL_ALBUM",
+        "like_count": 0,
+        "comments_count": 0,
+        "caption_head": "사람들이 당신을 기억하는 건 얼굴이 아니야.  처음 만난 사람이 집에 가서 떠올리는 건 당신의 이목구비가 아니라 지나갈 때 났던 향, 눈을 마주쳤던 순간, 여유 있게 걷던 뒷모습 같은 거야.  외모는 바꾸는 데 돈과 시간이 들어. 그런데 매력은 다르다. 매력은 '어떻게 생겼냐'가 아니라 '어떤 사람처럼 보이냐'에서 나오거든.  향이 은은한 사람은 자기 관리가 되는 사람처럼 보이고, 눈을 피하지 않는 사람은 자신 있는 사람처럼 보이고, 서두르지 않는 사람은 쫓기지 않는 삶을 사는 사람처럼 보여.  결국 사람들은 당신이 가진 걸 보는 게 아니라 당신이 풍기는 걸 느끼는 거야.  그리고 이건 하루아침에 생기지 않아. 매일 반복하는 작은 습관이 쌓여서 어느 순간 '그 사람 뭔가 있어'가 되는 거지.  좋은 소식은, 여기 있는 건 전부 공짜라는 것. 당신에게 더 좋은 소식은, 대부분은 이걸 알면서도 안 한다는 것.  남들이 안 하는 걸 하는 사람이 결국 기억에 남는다.  Mentis는 이런 이야기만 한다. 돈보다 습관으로, 얼굴보다 태도로 매력 있는 남자가 되는 법.  다음 이야기도 놓치기 싫으면 팔로우해둬.  #남자매력 #자기관리 #남자그루밍 #맨즈뷰티 #Mentis",
+        "insights": {
+          "reach": 3,
+          "views": 4,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "total_interactions": 0
+        },
+        "mentis": {
+          "folder": "2026-12-01_매력-포인트-5가지",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "17942972259401223",
+        "timestamp": "2026-11-30T11:17:01+0000",
+        "permalink": "https://www.instagram.com/reel/DgXRtjfIkpf/",
+        "media_type": "VIDEO",
+        "like_count": 0,
+        "comments_count": 0,
+        "caption_head": "남자 눈썹은 원래 더 잘 자란다.  잘 자라는 만큼 미간과 윗선이 쉽게 흐트러진다. 손볼 곳은 생각보다 적다.  정리 순서는 네 단계. ① 미간: 면도기를 코 양쪽에 대고, 그 사이 털만 정리한다 ② 아래로 빗기: 스풀리로 빗어 내려 타고난 모양을 확인하고, 그 선을 따라 정리한다 ③ 위로 빗기: 다시 빗어 올려 길게 삐져나온 털만 가위로 자른다 ④ 채우기: 옅거나 비대칭인 곳은 아이브로우 펜 굵은 쪽으로, 끝부분은 얇은 면으로 다듬는다  단, 자연스러운 눈썹 라인을 벗어나지 않을 것. 펜이 짙게 들어갔다면 스풀리로 빗어내면 된다.  거울 앞에서 순서가 헷갈릴 때 꺼내 볼 수 있게 저장해두길.  #남자자기관리 #맨티스 #남자눈썹 #눈썹정리 #남자눈썹정리 #남자그루밍 #아이브로우펜  🎥 영상: @Elijah Forcier",
+        "insights": {
+          "reach": 155,
+          "views": 164,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "follows": null,
+          "profile_visits": null,
+          "total_interactions": 0
+        },
+        "mentis": {
+          "folder": "2026-11-30_눈썹정리",
+          "format": "세딸"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "18651807292023898",
+        "timestamp": "2026-11-26T11:05:49+0000",
+        "permalink": "https://www.instagram.com/p/DgM9SkRoe94/",
+        "media_type": "CAROUSEL_ALBUM",
+        "like_count": 0,
+        "comments_count": 2,
+        "caption_head": "이성은 당신이 놓치는 것을 본다  호감은 얼굴보다 사소한 디테일에서 먼저 갈린다. 당신은 스스로를 얼마나 준비해두었는가.  이성은 하나하나를 따지는 게 아니다. 당신이 당신을 돌보는 사람인지를 알아챌 뿐이다.  챙겨야 할 포인트는 다섯 가지. ① 손톱: 짧게 유지하고 큐티클 정리, 주 1회 손톱깎이와 버퍼로 단면 정돈 ② 눈썹: 미간 잡털과 눈썹 아래 잔털만 제거, 눈썹산은 건드리지 않는다 ③ 몸: 벌크보다 탄력. 깔끔한 식단과 정해진 날 30분 이상의 운동 ④ 잔향: 샴푸·바디워시·섬유유연제·향수를 같은 계열로, 향수는 1~2회 옷 안쪽에 ⑤ 피부톤: 선크림 후 커버로션으로 티 나지 않게 균일하게  결국 매력은 자신을 통제하는 사람에게서 나온다.  다섯 가지를 하나씩 점검하려면 저장해두길.",
+        "insights": {
+          "reach": 2,
+          "views": 2,
+          "likes": 0,
+          "comments": 2,
+          "shares": 0,
+          "saved": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "total_interactions": 2
+        },
+        "mentis": {
+          "folder": "2026-11-26_이성이-캐치하는-5가지",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "18649830109013982",
+        "timestamp": "2026-11-24T11:01:09+0000",
+        "permalink": "https://www.instagram.com/p/DgHzKgxjZbE/",
+        "media_type": "CAROUSEL_ALBUM",
+        "like_count": 0,
+        "comments_count": 2,
+        "caption_head": "면도를 매일 대충 하고 있지는 않은가  매일 하는 일일수록 방식이 피부에 그대로 남는다. 인그로운 헤어, 모낭염, 거칠게 올라오는 수염 자국이 그 흔적이다.  다중 날은 수염을 당겨 자르기 때문에 단면이 굵고 거칠어진다. 날 하나로 표면에서 자르는 안전 면도기를 권하는 이유다.  면도 루틴은 다섯 단계. ① 따뜻한 물로 수염 불리기 2분 ② 브러시로 거품 내기 1분 ③ 결대로 면도, 필요하면 옆결 한 번 더 4분 ④ 찬물 헹굼 후 애프터 쉐이브 1분 ⑤ 손바닥으로 눌러 보습 1분  처음 2주는 결대로만, 힘을 빼고 각도는 30도. 면도 직후 피부는 진정이 우선이고 향은 덤이다.  내일 아침 거울 앞에서 다시 꺼내 보려면 저장해두길.",
+        "insights": {
+          "reach": 2,
+          "views": 3,
+          "likes": 0,
+          "comments": 2,
+          "shares": 0,
+          "saved": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "total_interactions": 2
+        },
+        "mentis": {
+          "folder": "2026-11-24_면도",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      }
+    ],
+    "comments": [],
+    "reference": [
+      {
+        "username": "iamtheserkan",
+        "followers_count": 132482,
+        "media_count": 292,
+        "media": [
+          {
+            "timestamp": "2026-12-12T06:00:03+0000",
+            "permalink": "https://www.instagram.com/p/DguCTVCpgcd/",
+            "media_type": "IMAGE",
+            "like_count": null,
+            "comments_count": 1,
+            "caption_head": "어느 날 문득, 달라져 있을 자신 📈  자기관리를 하다 보면 들인 노력에 비해 달라지는 것이 없는 시간이 찾아옵니다. 운동은 꾸준히 했는데 거울 속 몸은 그대로고, 루틴을 만들려 애썼는데 예전으로 돌아가기도 합니다."
+          },
+          {
+            "timestamp": "2026-12-11T06:00:01+0000",
+            "permalink": "https://www.instagram.com/p/DgzCVeiEvpp/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": 328,
+            "comments_count": 0,
+            "caption_head": "요즘은 피드가 또 하나의 얼굴 역할을 하니까요  *출처: Digital Photography School, James Maher — 「Capturing Better Portraits Between Poses」 / 헤"
+          },
+          {
+            "timestamp": "2026-12-10T06:00:01+0000",
+            "permalink": "https://www.instagram.com/p/DgwdhKBlow8/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": null,
+            "comments_count": 0,
+            "caption_head": "겨울 준비, 두꺼운 옷만 꺼내면 끝일까요?  당기는 얼굴, 푸석한 머리끝, 자꾸 일어나는 손 거스러미. 추워질수록 평소의 관리만으로는 아쉬운 부분이 생깁니다. 새 제품을 더 사기 전에, 매일 반복하는 습관부터 살펴보"
+          },
+          {
+            "timestamp": "2026-12-09T06:00:01+0000",
+            "permalink": "https://www.instagram.com/p/Dgt4qrZksa5/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": 444,
+            "comments_count": 3,
+            "caption_head": "주기적으로 투자해야하는 자기관리템 💼  비싼 코트를 고를 때는 과감하면서 세탁비는 아까워하고, 몸을 만드는 데는 시간을 쓰면서 늘어진 운동복은 그대로 입습니다. 매일 피부에 닿는 수건보다 가끔 입을 새 옷에 더 쉽게"
+          },
+          {
+            "timestamp": "2026-12-09T01:00:06+0000",
+            "permalink": "https://www.instagram.com/reel/DgtWYdlxm2m/",
+            "media_type": "VIDEO",
+            "like_count": 181,
+            "comments_count": 1,
+            "caption_head": "데이트 당일, 최소한의 외모관리 5  가까이 마주 앉는 날에는 작은 부분도 눈에 들어옵니다. 외출 전 이 다섯 가지로 한결 깔끔한 인상을 준비해보세요.  1️⃣ 수염부터 깔끔하게 정리 입 주변과 턱에 듬성듬성 자란 "
+          },
+          {
+            "timestamp": "2026-12-08T06:00:01+0000",
+            "permalink": "https://www.instagram.com/p/DgrT4SzEiBW/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": 170,
+            "comments_count": 1,
+            "caption_head": "물을 마시면 피부도 촉촉해지는 거 맞을까요?  평소 물을 적게 마셨던 사람이 섭취량을 늘리자, 피부 수분도가 높아진 결과가 보고됐습니다. 다만 피부에서 수분이 빠져나가는 정도에는 변화가 없었죠. 물을 마시는 것과 바"
+          },
+          {
+            "timestamp": "2026-12-07T05:52:56+0000",
+            "permalink": "https://www.instagram.com/p/DgouPCuEgee/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": null,
+            "comments_count": 2,
+            "caption_head": "‘이번 주에 시작할 의류 관리 루틴을 골라보세요.’   🗓️ 2026年 12月 2週   더 다양한 자기관리 루틴은 매일 스토리에서 확인할 수 있습니다 👉🏿"
+          },
+          {
+            "timestamp": "2026-12-06T06:00:01+0000",
+            "permalink": "https://www.instagram.com/p/DgmKP97klNb/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": null,
+            "comments_count": 10,
+            "caption_head": "계절이 마음을 조금 흔들어 놓더라도 🌫  해가 짧아지는 겨울에는 마음이 가라앉기 쉽습니다. 평소보다 무기력하고 내 모습이 낯설게 느껴지기도 하죠.  계절의 영향을 이해하고, 기분이 하루의 모든 결정을 대신하지 않도록"
+          },
+          {
+            "timestamp": "2026-12-05T06:00:02+0000",
+            "permalink": "https://www.instagram.com/p/Dgjlg0IEvI4/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": 719,
+            "comments_count": 6,
+            "caption_head": "나를 위한 작은 습관들이 불러온 힘찬 변화."
+          },
+          {
+            "timestamp": "2026-12-04T06:14:56+0000",
+            "permalink": "https://www.instagram.com/p/DghCXfeklgN/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": null,
+            "comments_count": 2,
+            "caption_head": "대표님들 자기관리 시작하셔야 합니다 ⏱️  사업을 하다 보면 고객과 동료를 설득하는 데 많은 시간을 씁니다. 무엇을 말할지, 어떤 조건을 제안할지 고민하죠. 하지만 상대는 설명을 듣기 전부터 나를 보고 있습니다. 시"
+          },
+          {
+            "timestamp": "2026-12-04T01:00:02+0000",
+            "permalink": "https://www.instagram.com/p/DggeYhZkpXn/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": null,
+            "comments_count": 4,
+            "caption_head": "#제품제공 치아미백... 한 번도 안한사람은 많지만 한 번만 해본 사람은 없다는.  선뜻 제품선물 보내주신 liveorals_official 감사합니다 🦷  *출처: Journal of Dentistry(2020),"
+          },
+          {
+            "timestamp": "2026-12-03T06:00:01+0000",
+            "permalink": "https://www.instagram.com/p/Dgeb4miEtGb/",
+            "media_type": "CAROUSEL_ALBUM",
+            "like_count": 437,
+            "comments_count": 2,
+            "caption_head": "신경쓰고 나갈 만한 약속이 많은 연말입니다 🎄  나가기 전에는 머리부터 옷차림까지 공들이지만, 집에 돌아오면 그대로 눕고 싶어지죠. 그래도 오늘 바른 것과 입은 것, 챙겨 나간 물건까지 정리해야 하루의 관리가 끝납니"
+          }
+        ]
+      }
+    ]
+  },
+  "threads": {
+    "account": {
+      "followers_count": 3
+    },
+    "posts": [
+      {
+        "id": "17963431338322910",
+        "timestamp": "2026-12-11T03:12:03+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/Dgyu8CXDiUb",
+        "text_head": "피부 좋은 남자들, 비싼 화장품 쓰는 거 아니더라.  남들이 안 하는 걸 하고 있을 뿐. 뻔하지 않은 피부 루틴 6개 정리해봄 🧵",
+        "insights": {
+          "views": 684,
+          "likes": 4,
+          "replies": 8,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": {
+          "folder": "2026-12-11_덜어냄(ㅅㅎ)",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "18117368291142489",
+        "timestamp": "2026-12-08T22:00:00+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/DgtBo4ACb83",
+        "text_head": "피부 좋은 남자들, 비싼 화장품 쓰는 거 아니더라.  남들이 안 하는 걸 하고 있을 뿐. 뻔하지 않은 피부 루틴 6개 정리해봄 🧵",
+        "insights": {
+          "views": 232,
+          "likes": 1,
+          "replies": 8,
+          "reposts": 1,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": {
+          "folder": "2026-12-09_피부관리루틴(ㅅㅎ)",
+          "format": "캐러셀"
+        },
+        "save_share": 1,
+        "save_share_rate": 0.4
+      },
+      {
+        "id": "18159766696525811",
+        "timestamp": "2026-12-08T00:02:35+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/Dgqq3qtI9uq",
+        "text_head": "샤워 매일 하는데 피부 좋은 남자랑 안 좋은 남자는 왜 갈릴까?  차이는 '얼마나 오래'가 아니라 '어떤 순서로'였다 🧵",
+        "insights": {
+          "views": 7,
+          "likes": 0,
+          "replies": 8,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": {
+          "folder": "2026-12-08_나이트루틴",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "17997788151025726",
+        "timestamp": "2026-12-03T12:40:27+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/DgfJrpGoHaJ",
+        "text_head": "영양제 10통 먹는 남자보다 1통 제대로 먹는 남자가 더 좋아지더라.  목적별로 진짜 필요한 것만 정리해봄 🧵",
+        "insights": {
+          "views": 673,
+          "likes": 0,
+          "replies": 8,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": {
+          "folder": "2026-12-03_지금-당신에게-필요한-영양제",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "18098625755660431",
+        "timestamp": "2026-12-01T12:56:41+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/DgaB5cvIWSE",
+        "text_head": "여자들이 \"그 사람 뭔가 있어\"라고 말하는 남자들, 얼굴 때문이 아니더라.  공통점 5개 정리해봄 🧵",
+        "insights": {
+          "views": 271,
+          "likes": 3,
+          "replies": 7,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": {
+          "folder": "2026-12-01_매력-포인트-5가지",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "18118036837860012",
+        "timestamp": "2026-11-26T11:06:28+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/DgM9TtNHM8G",
+        "text_head": "이성은 당신이 놓치는 것을 먼저 본다.  얼굴이 아니라 사소한 디테일이다. 그리고 그 디테일로 당신이 자신을 돌보는 사람인지 알아챈다.  1. 잘 정리된 손톱 손은 대화 중 가장 많이 보이는 곳이다. 짧게, 단면까지",
+        "insights": {
+          "views": 1119,
+          "likes": 3,
+          "replies": 1,
+          "reposts": 1,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": {
+          "folder": "2026-11-26_이성이-캐치하는-5가지",
+          "format": "캐러셀"
+        },
+        "save_share": 1,
+        "save_share_rate": 0.1
+      },
+      {
+        "id": "18073871792787455",
+        "timestamp": "2026-11-24T11:01:50+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/DgHzL__IAqM",
+        "text_head": "면도는 도구보다 시간의 문제다.  바쁜 아침엔 카트리지, 여유로운 주말엔 안전 면도기. 정답은 없다. 취향이다.  다만 일주일에 한 번은 이렇게 해보길 권한다.  1. 따뜻한 물로 수염 불리기 2분 2. 브러시로 거",
+        "insights": {
+          "views": 40,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": {
+          "folder": "2026-11-24_면도",
+          "format": "캐러셀"
+        },
+        "save_share": 0,
+        "save_share_rate": 0.0
+      },
+      {
+        "id": "17956298886278273",
+        "timestamp": "2026-11-17T13:47:43+0000",
+        "permalink": "https://www.threads.com/@bethementis/post/Df2Eq9xIMAK",
+        "text_head": "요즘 같이 날씨 오락가락할 때 가장 큰 피부 고민은 뭐가 있나",
+        "insights": {
+          "views": 32,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "mentis": null,
+        "save_share": 0,
+        "save_share_rate": 0.0
+      }
+    ],
+    "replies": []
+  },
+  "youtube": {
+    "channel": {
+      "viewCount": 8029,
+      "subscriberCount": 44,
+      "videoCount": 17
+    },
+    "videos": [
+      {
+        "id": "GDuubT1rw5o",
+        "title": "피부 좋은 남자들은 비싼 화장품을 쓰는 게 아니야. #Shorts",
+        "published_at": "2026-12-11T03:14:08Z",
+        "url": "https://youtube.com/shorts/GDuubT1rw5o",
+        "statistics": {
+          "viewCount": 75,
+          "likeCount": 0,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-12-11_덜어냄(ㅅㅎ)",
+          "format": "캐러셀"
+        }
+      },
+      {
+        "id": "nloxTxhzpLY",
+        "title": "피부 좋은 남자들은 비싼 화장품을 쓰는 게 아니야. #Shorts",
+        "published_at": "2026-12-08T22:01:38Z",
+        "url": "https://youtube.com/shorts/nloxTxhzpLY",
+        "statistics": {
+          "viewCount": 228,
+          "likeCount": 0,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-12-09_피부관리루틴(ㅅㅎ)",
+          "format": "캐러셀"
+        }
+      },
+      {
+        "id": "HMOQx-nWjrE",
+        "title": "당신 샤워, 그냥 씻기만 하고 있진 않나? #Shorts",
+        "published_at": "2026-12-08T00:04:31Z",
+        "url": "https://youtube.com/shorts/HMOQx-nWjrE",
+        "statistics": {
+          "viewCount": 261,
+          "likeCount": 0,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-12-08_나이트루틴",
+          "format": "캐러셀"
+        }
+      },
+      {
+        "id": "O5tzSnOJYxs",
+        "title": "지금 당신에게 필요한 영양제 #Shorts",
+        "published_at": "2026-12-03T12:43:02Z",
+        "url": "https://youtube.com/shorts/O5tzSnOJYxs",
+        "statistics": {
+          "viewCount": 64,
+          "likeCount": 1,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-12-03_지금-당신에게-필요한-영양제",
+          "format": "캐러셀"
+        }
+      },
+      {
+        "id": "ccye3AF04u4",
+        "title": "당신들이 놓치는 매력포인트 5가지 #Shorts",
+        "published_at": "2026-12-01T12:58:15Z",
+        "url": "https://youtube.com/shorts/ccye3AF04u4",
+        "statistics": {
+          "viewCount": 130,
+          "likeCount": 0,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-12-01_매력-포인트-5가지",
+          "format": "캐러셀"
+        }
+      },
+      {
+        "id": "76f5HMXx7Nk",
+        "title": "남자 눈썹은 원래 더 잘 자란다. #Shorts",
+        "published_at": "2026-11-30T11:17:35Z",
+        "url": "https://youtube.com/shorts/76f5HMXx7Nk",
+        "statistics": {
+          "viewCount": 1203,
+          "likeCount": 9,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-11-30_눈썹정리",
+          "format": "세딸"
+        }
+      },
+      {
+        "id": "4Mc9zaLskI4",
+        "title": "이성은 당신이 놓치는 것을 본다 #Shorts",
+        "published_at": "2026-11-26T11:07:15Z",
+        "url": "https://youtube.com/shorts/4Mc9zaLskI4",
+        "statistics": {
+          "viewCount": 271,
+          "likeCount": 0,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-11-26_이성이-캐치하는-5가지",
+          "format": "캐러셀"
+        }
+      },
+      {
+        "id": "sTAQqWpxWNk",
+        "title": "면도를 매일 대충 하고 있지는 않은가 #Shorts",
+        "published_at": "2026-11-24T11:02:32Z",
+        "url": "https://youtube.com/shorts/sTAQqWpxWNk",
+        "statistics": {
+          "viewCount": 59,
+          "likeCount": 0,
+          "dislikeCount": 0,
+          "favoriteCount": 0,
+          "commentCount": 0
+        },
+        "mentis": {
+          "folder": "2026-11-24_면도",
+          "format": "캐러셀"
+        }
+      }
+    ]
+  },
+  "tiktok": null,
+  "naver": null,
+  "xhs": null
+}
