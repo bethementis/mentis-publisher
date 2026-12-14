@@ -284,7 +284,18 @@ def read_screen_text(video, step=0.5):
         out.append({"start": a, "end": round(b + step, 2), "text": _sentence_case(best)})
     for x, y in zip(out, out[1:]):
         x["end"] = min(x["end"], y["start"])
-    return out
+    # 한 화면에 문장이 둘이면 시간을 글자 수대로 나눠 문장마다 따로 (번역·자막이 문장 단위로 끊기게)
+    split = []
+    for s in out:
+        parts = [p for p in re.split(r"(?<=[.?!])\s+(?=[A-Z])", s["text"]) if p]
+        if len(parts) < 2 or min(len(p.split()) for p in parts) < 2:
+            split.append(s); continue
+        t, span, n = s["start"], s["end"] - s["start"], sum(len(p) for p in parts)
+        for p in parts:
+            d = span * len(p) / n
+            split.append({"start": round(t, 2), "end": round(t + d, 2), "text": p})
+            t += d
+    return split
 
 
 def translate(texts, context):
