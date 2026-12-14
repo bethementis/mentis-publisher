@@ -3,9 +3,117 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 0.76,
-      "text": "저는 C입니다",
-      "src": "I am C"
+      "end": 1.5,
+      "text": "체취가 좋지 않은 4가지 이유",
+      "src": "4-reasons you don't smell good"
+    },
+    {
+      "start": 1.5,
+      "end": 4.0,
+      "text": "1. 몇 주 동안 같은 수건을 사용하는 것",
+      "src": "1. Using the same towel for weeks"
+    },
+    {
+      "start": 4.0,
+      "end": 4.63,
+      "text": "축축한 수건에는 악취를",
+      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
+    },
+    {
+      "start": 4.63,
+      "end": 5.15,
+      "text": "유발하는 박테리아가",
+      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
+    },
+    {
+      "start": 5.15,
+      "end": 5.88,
+      "text": "번식합니다. 이 박테리아가",
+      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
+    },
+    {
+      "start": 5.88,
+      "end": 6.5,
+      "text": "다시 피부로 옮겨집니다",
+      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "2. 과도한 체모",
+      "src": "2. Excess body hair"
+    },
+    {
+      "start": 8.5,
+      "end": 10.25,
+      "text": "체모는 습기와 냄새를 가두게 됩니다.",
+      "src": "Hair traps moisture and odour. Keepit clean and groomed"
+    },
+    {
+      "start": 10.25,
+      "end": 12.0,
+      "text": "깨끗하게 관리하고 단정하게 정리하세요",
+      "src": "Hair traps moisture and odour. Keepit clean and groomed"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "3. 귀 뒤를 깨끗이 씻지 않는 것",
+      "src": "3. Not cleaning behind yourears"
+    },
+    {
+      "start": 14.0,
+      "end": 14.81,
+      "text": "이 부위에는 피지와 땀이",
+      "src": "Productand sweat builds uphere. You might not smell it but others do"
+    },
+    {
+      "start": 14.81,
+      "end": 15.56,
+      "text": "쌓입니다. 본인이 맡지",
+      "src": "Productand sweat builds uphere. You might not smell it but others do"
+    },
+    {
+      "start": 15.56,
+      "end": 16.37,
+      "text": "못할지라도 다른 사람들은",
+      "src": "Productand sweat builds uphere. You might not smell it but others do"
+    },
+    {
+      "start": 16.37,
+      "end": 17.0,
+      "text": "맡을 수 있습니다.",
+      "src": "Productand sweat builds uphere. You might not smell it but others do"
+    },
+    {
+      "start": 17.0,
+      "end": 19.5,
+      "text": "4. 자신에게 맞지 않는 향수 사용",
+      "src": "4. Using the wrong fragrance"
+    },
+    {
+      "start": 19.5,
+      "end": 20.47,
+      "text": "향수는 사람마다 피부에",
+      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
+    },
+    {
+      "start": 20.47,
+      "end": 21.35,
+      "text": "닿았을 때 다른 향을",
+      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
+    },
+    {
+      "start": 21.35,
+      "end": 22.46,
+      "text": "냅니다. 자신에게 정말 잘",
+      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
+    },
+    {
+      "start": 22.46,
+      "end": 23.5,
+      "text": "어울리는 향을 찾아보세요",
+      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
     }
   ],
   "steps": [],
