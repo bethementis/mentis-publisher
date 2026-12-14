@@ -313,7 +313,7 @@ def translate(texts, context):
             r = requests.post(f"https://{host}/v2/translate", timeout=60,
                               headers={"Authorization": f"DeepL-Auth-Key {key}"},
                               json={"text": texts[i:i + 50], "source_lang": "EN", "target_lang": "KO",
-                                    "context": context[:4000]})
+                                    **({"context": context[:4000]} if context else {})})
             if r.status_code not in (401, 403):
                 hosts = [host]
                 break
@@ -362,6 +362,11 @@ def make_subs(job_dir):
                 s["src"] = s["text"]
             try:
                 ko = translate([s["src"] for s in segments], " ".join(s["src"] for s in segments))
+                # 문맥을 주면 짧은 문장에 앞뒤 문장까지 붙여 번역할 때가 있다: 원문보다 너무 길면 문맥 없이 다시
+                long = [i for i, t in enumerate(ko) if len(t) > 2 * len(segments[i]["src"]) + 10]
+                if long:
+                    for i, t in zip(long, translate([segments[i]["src"] for i in long], "")):
+                        ko[i] = t
                 for s, t in zip(segments, ko):
                     s["text"] = t
             except Exception as e:  # 번역이 안 돼도 영어 자막은 남겨서 사용자가 고칠 수 있게
