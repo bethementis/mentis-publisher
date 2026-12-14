@@ -15,27 +15,21 @@
     },
     {
       "start": 4.0,
-      "end": 4.63,
+      "end": 4.65,
       "text": "축축한 수건에는 악취를",
-      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
+      "src": "Odour-causing bacteria builds upon damptowels."
     },
     {
-      "start": 4.63,
-      "end": 5.15,
-      "text": "유발하는 박테리아가",
-      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
+      "start": 4.65,
+      "end": 5.47,
+      "text": "유발하는 세균이 번식합니다.",
+      "src": "Odour-causing bacteria builds upon damptowels."
     },
     {
-      "start": 5.15,
-      "end": 5.88,
-      "text": "번식합니다. 이 박테리아가",
-      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
-    },
-    {
-      "start": 5.88,
+      "start": 5.47,
       "end": 6.5,
-      "text": "다시 피부로 옮겨집니다",
-      "src": "Odour-causing bacteria builds upon damptowels. This transfers back to your skin"
+      "text": "이것이 다시 피부로 옮겨집니다",
+      "src": "This transfers back to your skin"
     },
     {
       "start": 6.5,
@@ -45,15 +39,15 @@
     },
     {
       "start": 8.5,
-      "end": 10.25,
+      "end": 10.44,
       "text": "체모는 습기와 냄새를 가두게 됩니다.",
-      "src": "Hair traps moisture and odour. Keepit clean and groomed"
+      "src": "Hair traps moisture and odour."
     },
     {
-      "start": 10.25,
+      "start": 10.44,
       "end": 12.0,
       "text": "깨끗하게 관리하고 단정하게 정리하세요",
-      "src": "Hair traps moisture and odour. Keepit clean and groomed"
+      "src": "Keepit clean and groomed"
     },
     {
       "start": 12.0,
@@ -63,27 +57,57 @@
     },
     {
       "start": 14.0,
-      "end": 14.81,
-      "text": "이 부위에는 피지와 땀이",
-      "src": "Productand sweat builds uphere. You might not smell it but others do"
+      "end": 15.39,
+      "text": "이 부위에는 피지와 땀이 쌓입니다.",
+      "src": "Productand sweat builds uphere."
     },
     {
-      "start": 14.81,
-      "end": 15.56,
-      "text": "쌓입니다. 본인이 맡지",
-      "src": "Productand sweat builds uphere. You might not smell it but others do"
+      "start": 15.39,
+      "end": 15.57,
+      "text": "본인은 냄새를 못 맡을지",
+      "src": "You might not smell it but others do"
     },
     {
-      "start": 15.56,
-      "end": 16.37,
-      "text": "못할지라도 다른 사람들은",
-      "src": "Productand sweat builds uphere. You might not smell it but others do"
+      "start": 15.57,
+      "end": 15.8,
+      "text": "몰라도 다른 사람들은 맡을 수",
+      "src": "You might not smell it but others do"
     },
     {
-      "start": 16.37,
+      "start": 15.8,
+      "end": 15.99,
+      "text": "있습니다. 4. 자신에게",
+      "src": "You might not smell it but others do"
+    },
+    {
+      "start": 15.99,
+      "end": 16.2,
+      "text": "맞지 않는 향수 사용 향수는",
+      "src": "You might not smell it but others do"
+    },
+    {
+      "start": 16.2,
+      "end": 16.4,
+      "text": "사람마다 피부에 닿았을 때",
+      "src": "You might not smell it but others do"
+    },
+    {
+      "start": 16.4,
+      "end": 16.61,
+      "text": "다른 향을 냅니다. 자신에게",
+      "src": "You might not smell it but others do"
+    },
+    {
+      "start": 16.61,
+      "end": 16.8,
+      "text": "정말 잘 어울리는 향수를",
+      "src": "You might not smell it but others do"
+    },
+    {
+      "start": 16.8,
       "end": 17.0,
-      "text": "맡을 수 있습니다.",
-      "src": "Productand sweat builds uphere. You might not smell it but others do"
+      "text": "찾아보세요. 본인은 냄새를",
+      "src": "You might not smell it but others do"
     },
     {
       "start": 17.0,
@@ -93,27 +117,27 @@
     },
     {
       "start": 19.5,
-      "end": 20.47,
-      "text": "향수는 사람마다 피부에",
-      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
+      "end": 20.92,
+      "text": "향수는 사람마다 피부에 닿았을",
+      "src": "Fragrances smell different on everyone's skin."
     },
     {
-      "start": 20.47,
-      "end": 21.35,
-      "text": "닿았을 때 다른 향을",
-      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
+      "start": 20.92,
+      "end": 21.99,
+      "text": "때 다른 향을 냅니다.",
+      "src": "Fragrances smell different on everyone's skin."
     },
     {
-      "start": 21.35,
-      "end": 22.46,
-      "text": "냅니다. 자신에게 정말 잘",
-      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
+      "start": 21.99,
+      "end": 22.61,
+      "text": "자신에게 정말 잘",
+      "src": "Find what actually suits you"
     },
     {
-      "start": 22.46,
+      "start": 22.61,
       "end": 23.5,
       "text": "어울리는 향을 찾아보세요",
-      "src": "Fragrances smell different on everyone's skin. Find what actually suits you"
+      "src": "Find what actually suits you"
     }
   ],
   "steps": [],
