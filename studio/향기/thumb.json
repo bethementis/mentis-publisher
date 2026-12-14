@@ -1,0 +1,19 @@
+{
+  "design": "magazine",
+  "text": "향기로운 남자가 되는 방법",
+  "t": 1.3972802999999998,
+  "opt": {
+    "size": 125,
+    "offset": 0,
+    "dim": 25,
+    "logo": "auto",
+    "text": {
+      "font": "pretendard"
+    },
+    "logoVariant": "text",
+    "logoColor": "#f7f7f7",
+    "logoSize": 85,
+    "logoX": 0,
+    "logoY": 1385
+  }
+}
