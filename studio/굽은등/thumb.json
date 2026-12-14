@@ -1,0 +1,19 @@
+{
+  "design": "magazine",
+  "text": "굽은등을 피는 최고의 운동",
+  "t": 1.1,
+  "opt": {
+    "size": 125,
+    "offset": 0,
+    "dim": 25,
+    "logo": "auto",
+    "text": {
+      "font": "pretendard"
+    },
+    "logoVariant": "text",
+    "logoColor": "#f7f7f7",
+    "logoSize": 85,
+    "logoX": 0,
+    "logoY": 1385
+  }
+}
