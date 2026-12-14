@@ -1,1 +1,7 @@
-{"step":"subs","state":"queued","at":"2026-12-14T16:13:50+09:00"}
+{
+  "step": "subs",
+  "state": "done",
+  "at": "2026-12-14T16:14:54+09:00",
+  "segments": 1,
+  "warnings": []
+}

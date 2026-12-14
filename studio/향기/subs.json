@@ -1,0 +1,16 @@
+{
+  "duration": 23.29,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.76,
+      "text": "저는 C입니다",
+      "src": "I am C"
+    }
+  ],
+  "steps": [],
+  "hook": "",
+  "credit": "영상: @shakeel",
+  "credit_on": true,
+  "styles": {}
+}
