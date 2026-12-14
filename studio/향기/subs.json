@@ -2,19 +2,19 @@
   "duration": 23.29,
   "segments": [
     {
-      "start": 0.0,
+      "start": 0,
       "end": 1.5,
       "text": "체취가 좋지 않은 4가지 이유",
       "src": "4-reasons you don't smell good"
     },
     {
       "start": 1.5,
-      "end": 4.0,
+      "end": 4,
       "text": "1. 몇 주 동안 같은 수건을 사용하는 것",
       "src": "1. Using the same towel for weeks"
     },
     {
-      "start": 4.0,
+      "start": 4,
       "end": 4.65,
       "text": "축축한 수건에는 악취를",
       "src": "Odour-causing bacteria builds upon damptowels."
@@ -45,18 +45,18 @@
     },
     {
       "start": 10.44,
-      "end": 12.0,
+      "end": 12,
       "text": "깨끗하게 관리하고 단정하게 정리하세요",
       "src": "Keepit clean and groomed"
     },
     {
-      "start": 12.0,
-      "end": 14.0,
+      "start": 12,
+      "end": 14,
       "text": "3. 귀 뒤를 깨끗이 씻지 않는 것",
       "src": "3. Not cleaning behind yourears"
     },
     {
-      "start": 14.0,
+      "start": 14,
       "end": 15.39,
       "text": "이 부위에는 피지와 땀이 쌓입니다.",
       "src": "Productand sweat builds uphere."
@@ -69,12 +69,12 @@
     },
     {
       "start": 16.28,
-      "end": 17.0,
+      "end": 17,
       "text": "다른 사람들은 맡을 수 있습니다",
       "src": "You might not smell it but others do"
     },
     {
-      "start": 17.0,
+      "start": 17,
       "end": 19.5,
       "text": "4. 자신에게 맞지 않는 향수 사용",
       "src": "4. Using the wrong fragrance"
@@ -105,8 +105,17 @@
     }
   ],
   "steps": [],
-  "hook": "",
+  "hook": "체취가 좋지 않은 4가지 이유",
   "credit": "영상: @shakeel",
-  "credit_on": true,
-  "styles": {}
+  "credit_on": false,
+  "styles": {
+    "hook": {
+      "box": "#000000"
+    },
+    "subtitle": {
+      "box": "",
+      "y": 1400,
+      "size": 52
+    }
+  }
 }
