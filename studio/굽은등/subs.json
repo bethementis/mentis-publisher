@@ -2,7 +2,7 @@
   "duration": 15.9,
   "segments": [
     {
-      "start": 0.0,
+      "start": 0,
       "end": 2.06,
       "text": "만약 이렇게 허리를 구부린 자세라면,",
       "src": "If you have slouched posture like this,"
@@ -39,12 +39,12 @@
     },
     {
       "start": 6.58,
-      "end": 8.0,
+      "end": 8,
       "text": "바닥에 엎드린 채로, 팔을 벌리고",
       "src": "Just lay flat on the ground, spread your"
     },
     {
-      "start": 8.0,
+      "start": 8,
       "end": 9.7,
       "text": "팔을 양쪽으로 벌리고, 엄지손가락을",
       "src": "arms out to the side, point your thumbs"
@@ -89,6 +89,11 @@
   "steps": [],
   "hook": "",
   "credit": "영상: @RAJ & ROH",
-  "credit_on": true,
-  "styles": {}
+  "credit_on": false,
+  "styles": {
+    "hook": {
+      "box": "#000000",
+      "box_opacity": 0.85
+    }
+  }
 }
