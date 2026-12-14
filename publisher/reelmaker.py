@@ -2,6 +2,7 @@
 맨티스 릴스 만들기 — 업로드 툴의 '릴스 만들기' 작업 폴더(studio/이름/)를 처리한다.
 
   python publisher/reelmaker.py subs   studio/이름   # 자막 만들기: 받아쓰기(Whisper) + 번역(DeepL) → subs.json
+                                                     #   말소리 없이 화면에 영어 글자만 있으면 그 글자를 읽어서(OCR) 번역
   python publisher/reelmaker.py render studio/이름   # 릴스 완성: 9:16 + 로고 + 자막 + 크레딧 → reel.mp4 (95MB 이하)
   python publisher/reelmaker.py trim   studio/이름   # 자르기만: job.json 의 trim 대로 원본을 자르고 자막 시간을 당긴다 (subs·render 도 먼저 이걸 한다)
   python publisher/reelmaker.py preview studio/이름 출력폴더 [초,초,...]   # 완성본과 같은 화면을 몇 장 jpg 로 (자동 제작 예약 작업이 위치·색 확인용)
@@ -202,6 +203,90 @@ def transcribe(audio_src, lang):
     return out
 
 
+def _norm(t):
+    return re.sub(r"[^a-z0-9]", "", t.lower())
+
+
+def _sentence_case(t):
+    """'HAIR TRAPS MOISTURE' → 'Hair traps moisture' (대문자만 쓴 화면 글자를 번역이 잘 되게)."""
+    if sum(c.isupper() for c in t) < 0.7 * max(1, sum(c.isalpha() for c in t)):
+        return t
+    t = t.lower()
+    t = re.sub(r"(^|[.?!]\s+)([a-z])", lambda m: m[1] + m[2].upper(), t)
+    return re.sub(r"\bi\b", "I", t)
+
+
+def read_screen_text(video, step=0.5):
+    """말소리 없이 화면에 영어 글자만 있는 영상: 0.5초마다 화면 글자를 읽어(OCR) 자막 구간을 만든다.
+    같은 글자가 이어지는 동안을 한 자막으로 묶는다. 글자 덩어리 사이가 벌어져 있으면 문장을 나눈다."""
+    from rapidocr import LangRec, RapidOCR   # Actions 에서만 설치 (자막 만들기 단계). 영어 모델은 처음에 받아온다
+    import difflib
+    tmp = Path(tempfile.mkdtemp())
+    subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(video), "-vf", f"fps={1 / step},scale=720:-2",
+                    "-q:v", "3", str(tmp / "f%04d.jpg")], check=True)
+    engine = RapidOCR(params={"Rec.lang_type": LangRec.EN})   # 중국어 기본 모델은 영어 띄어쓰기를 빼먹는다
+    def ocr(path):
+        res = engine(str(path))
+        lines = []
+        for box, text, score in zip(res.boxes if res.boxes is not None else [], res.txts or [], res.scores or []):
+            text = " ".join(text.split())
+            if float(score) < 0.8 or len(re.findall(r"[A-Za-z]", text)) < 3:
+                continue
+            ys, xs = [p[1] for p in box], [p[0] for p in box]
+            lines.append((min(ys), max(ys) - min(ys), text, abs((min(xs) + max(xs)) / 2 - 360) < 72))
+        return sorted(lines)
+
+    def centered_letters(lines):
+        return sum(len(re.findall(r"[A-Za-z]", t)) for _, _, t, c in lines if c)
+
+    frames = []   # 장마다 [(y, 높이, 글자, 가운데인지)]
+    for f in sorted(tmp.glob("f*.jpg")):
+        # 흰 글씨만 남긴 그림도 읽어 본다: 뒤가 복잡하면(물건이 많으면) 원본에선 자막 줄을 놓칠 때가 있다
+        white = f.with_name("w_" + f.name)
+        Image.open(f).convert("L").point(lambda p: 255 if p > 235 else 0).save(white)
+        frames.append(max(ocr(f), ocr(white), key=centered_letters))
+    shutil.rmtree(tmp, ignore_errors=True)
+
+    # 자막 글자는 보통 가운데 정렬에 영상 내내 같은 크기: 가운데 글자들의 보통 높이에서 많이 벗어난 글자(상표·병 글자)는 뺀다
+    hs = sorted(h for ls in frames for _, h, _, c in ls if c)
+    med = hs[len(hs) // 2] if hs else 0
+    reads = []
+    for i, lines in enumerate(frames):
+        if any(c for *_, c in lines):
+            lines = [l for l in lines if l[3]]
+        if med:
+            lines = [l for l in lines if med * 0.6 <= l[1] <= med * 1.7]
+        parts, prev = [], None
+        for y, h, text, _ in lines:
+            if prev and y - (prev[0] + prev[1]) > h * 0.8 and not parts[-1].endswith((".", "?", "!")):
+                parts[-1] += "."   # 줄 사이가 벌어져 있으면 다른 문장
+            parts.append(text)
+            prev = (y, h)
+        reads.append((round(i * step, 2), " ".join(parts)))
+
+    groups = []   # [시작, 끝, [읽은 글자들]]
+    for t, text in reads:
+        if not text:
+            continue
+        g = groups[-1] if groups else None
+        a, b = _norm(g[2][-1]) if g else "", _norm(text)
+        # 같은 문구: 거의 같거나, 한쪽이 다른 쪽을 품을 때 (두 번째 줄이 늦게 뜨거나 손에 잠깐 가려질 때)
+        inside = min(len(a), len(b)) >= 12 and (a in b or b in a)
+        if g and t - g[1] <= step + 0.01 and (inside or difflib.SequenceMatcher(None, a, b).ratio() >= 0.75):
+            g[1] = t; g[2].append(text)
+        else:
+            groups.append([t, t, [text]])
+    out = []
+    for a, b, texts in groups:
+        best = max(set(texts), key=lambda x: (texts.count(x), len(x)))
+        if len(texts) == 1 and len(best.split()) < 2:
+            continue   # 한 번만 스친 한 단어는 화면 속 물건 글자일 때가 많다
+        out.append({"start": a, "end": round(b + step, 2), "text": _sentence_case(best)})
+    for x, y in zip(out, out[1:]):
+        x["end"] = min(x["end"], y["start"])
+    return out
+
+
 def translate(texts, context):
     key = os.environ.get("DEEPL_API_KEY", "").strip()
     if not key:
@@ -246,6 +331,19 @@ def make_subs(job_dir):
         fake = {"", "you", "thank you", "thanks for watching", "bye", "감사합니다", "시청해주셔서 감사합니다"}
         if len(segments) <= 2 and all(s["text"].strip(" .!?,").lower() in fake for s in segments):
             segments = []
+    if lang == "en":
+        # 말소리가 없거나 아주 짧으면(받아쓰기가 지어낸 한두 마디) 화면 속 영어 글자를 읽는다
+        spoken = sum(float(s["end"]) - float(s["start"]) for s in segments)
+        if not segments or spoken < total * 0.25:
+            try:
+                screen = read_screen_text(find_file(job_dir, "raw"))
+            except Exception as e:
+                screen = []
+                warnings.append(f"화면 글자 읽기 실패: {e}")
+            if screen:
+                segments = screen
+                warnings.append("말소리가 거의 없어서 화면 속 영어 글자를 읽어 자막을 만들었어요. 내용을 한 번 확인해 주세요.")
+    if (lang in ("en", "ko") and src) or (lang == "en" and segments):
         if not segments:
             warnings.append("말소리를 찾지 못했어요. 자막을 직접 써 주세요.")
         if lang == "en" and segments:

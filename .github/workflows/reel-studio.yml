@@ -42,7 +42,7 @@ jobs:
       - run: pip install -q requests pillow
       - name: 받아쓰기 프로그램 설치 (자막 만들기 때만)
         if: env.STEP == 'subs'
-        run: pip install -q faster-whisper
+        run: pip install -q faster-whisper rapidocr onnxruntime   # rapidocr = 말소리 없는 영상의 화면 속 영어 글자 읽기
       - name: 받아쓰기 모델 캐시
         if: env.STEP == 'subs'
         uses: actions/cache@v4
