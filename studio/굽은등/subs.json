@@ -3,26 +3,50 @@
   "segments": [
     {
       "start": 0,
+      "end": 1.1,
+      "text": "만약 이렇게 허리를",
+      "src": "If you have slouched posture like this,"
+    },
+    {
+      "start": 1.1,
       "end": 2.06,
-      "text": "만약 이렇게 허리를 구부린 자세라면,",
+      "text": "구부린 자세라면,",
       "src": "If you have slouched posture like this,"
     },
     {
       "start": 2.06,
+      "end": 2.5,
+      "text": "그냥 일어서서",
+      "src": "don't just try to stand up and squeeze"
+    },
+    {
+      "start": 2.5,
       "end": 2.82,
-      "text": "그냥 일어서서 어깨를 꽉",
+      "text": "어깨를 꽉",
       "src": "don't just try to stand up and squeeze"
     },
     {
       "start": 2.82,
+      "end": 3.1,
+      "text": "조이려고만",
+      "src": "don't just try to stand up and squeeze"
+    },
+    {
+      "start": 3.1,
       "end": 3.52,
-      "text": "조이려고만 하지 마세요",
+      "text": "하지 마세요",
       "src": "don't just try to stand up and squeeze"
     },
     {
       "start": 3.52,
+      "end": 4,
+      "text": "어깨를 모으는",
+      "src": "your shoulders together."
+    },
+    {
+      "start": 4,
       "end": 4.64,
-      "text": "어깨를 모으는 것부터 시작하세요.",
+      "text": "것부터 시작하세요.",
       "src": "your shoulders together."
     },
     {
@@ -92,8 +116,9 @@
   "credit_on": false,
   "styles": {
     "hook": {
-      "box": "#000000",
-      "box_opacity": 0.85
+      "box": "",
+      "box_opacity": 0.85,
+      "stroke": 7
     }
   }
 }
