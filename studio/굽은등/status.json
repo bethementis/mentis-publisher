@@ -1,1 +1,10 @@
-{"step":"render","state":"queued","at":"2026-12-14T16:19:13+09:00"}
+{
+  "step": "render",
+  "state": "done",
+  "at": "2026-12-14T16:20:07+09:00",
+  "seconds": 15.9,
+  "mb": 7.0,
+  "fit": "crop",
+  "music": null,
+  "warnings": []
+}
