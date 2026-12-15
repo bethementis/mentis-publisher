@@ -1,0 +1,28 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "17908270713611473",
+    "permalink": "https://www.instagram.com/reel/Dg9f8zJqq6a/"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "cXpjOU4g14E",
+    "url": "https://youtube.com/shorts/cXpjOU4g14E",
+    "privacy": "public",
+    "music": null
+  },
+  "tiktok": {
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7719430113229867029",
+    "mode": "inbox"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-12-14_굽은등",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": []
+  },
+  "updated_at": "2026-12-15T16:32:49+09:00"
+}
