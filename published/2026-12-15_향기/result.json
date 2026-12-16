@@ -1,0 +1,28 @@
+{
+  "instagram": {
+    "ok": true,
+    "media_id": "18109228259379963",
+    "permalink": "https://www.instagram.com/reel/Dg_x_UmhLO8/"
+  },
+  "youtube": {
+    "ok": true,
+    "video_id": "MxD0kdluRPM",
+    "url": "https://youtube.com/shorts/MxD0kdluRPM",
+    "privacy": "public",
+    "music": null
+  },
+  "tiktok": {
+    "ok": true,
+    "publish_id": "v_inbox_file~v2.7719758908927084545",
+    "mode": "inbox"
+  },
+  "outbox": {
+    "ok": true,
+    "path": "outbox/2026-12-15_향기",
+    "platforms": [
+      "naver"
+    ],
+    "skipped": []
+  },
+  "updated_at": "2026-12-16T13:48:56+09:00"
+}
