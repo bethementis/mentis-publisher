@@ -634,7 +634,11 @@ function bodyBlock(t){
   const blocks = String(t||"").split(/\n\s*\n/).filter(x=>x.trim());
   return blocks.map(b=>{
     const lines = b.split("\n").filter(l=>l.trim());
-    if (lines.length && lines.every(l=>/^\s*[-–·]\s/.test(l))) return `<ul class="s-dash">${lines.map(l=>`<li><span class="dm">-</span>${fmt(l.replace(/^\s*[-–·]\s/,""))}</li>`).join("")}</ul>`;
+    const isDash = l=>/^\s*[-–·•]\s/.test(l);
+    if (lines.length && isDash(lines[0])){ // a line without a dash right under a list line is that item's second line
+      const items = []; lines.forEach(l=>{ if (isDash(l) || !items.length) items.push([l.replace(/^\s*[-–·•]\s/,"")]); else items[items.length-1].push(l.trim()); });
+      return `<ul class="s-dash">${items.map(it=>`<li><span class="dm">-</span>${it.map(fmt).join("<br>")}</li>`).join("")}</ul>`;
+    }
     return `<p>${fmt(b.trim())}</p>`;
   }).join("");
 }
